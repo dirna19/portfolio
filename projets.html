@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets et réalisations | Portfolio de Nadhir Saf Saf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">Nadhir Saf Saf</a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰ Menu</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">1. Profil</a></li>
+        <li><a class="active" href="projets.html">2. Projets</a></li>
+        <li><a href="stages.html">3. Stages</a></li>
+        <li><a href="veille.html">4. Veille technologique</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="inner">
+    <h1>Projets et réalisations en formation</h1>
+    <p>Mes deux projets du BTS SIO SLAM, avec leurs objectifs, leur organisation, les technologies utilisées et mes réalisations.</p>
+  </div>
+</div>
+
+<main>
+
+  <!-- ===== Tableau de synthèse E5 ===== -->
+  <section id="synthese">
+    <h2>Tableau de synthèse E5</h2>
+    <p>Document officiel récapitulant mes réalisations professionnelles pour l'épreuve E5.</p>
+    <div class="actions">
+      <a class="btn" href="documents/tableau-synthese-E5.pdf" target="_blank" rel="noopener">Ouvrir le PDF</a>
+      <a class="btn outline" href="documents/tableau-synthese-E5.pdf" download>Télécharger</a>
+    </div>
+    <iframe class="embed pdf" src="documents/tableau-synthese-E5.pdf" title="Tableau de synthèse E5"></iframe>
+    <div class="todo"><strong>[À COMPLÉTER]</strong> Place ton tableau de synthèse dans <code>documents/</code> sous le nom <code>tableau-synthese-E5.pdf</code>. Tant qu'il n'y est pas, le cadre ci-dessus reste vide.</div>
+  </section>
+
+  <!-- ===== Compte-rendus de réalisations ===== -->
+  <section id="comptes-rendus">
+    <h2>Compte-rendus de réalisations</h2>
+    <table>
+      <thead>
+        <tr><th>Réalisation</th><th>Contexte</th><th>Statut</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="#projet1">Travel World</a></td>
+          <td>Projet de 2e année, en binôme</td>
+          <td><span class="status progress">En cours</span></td>
+        </tr>
+        <tr>
+          <td><a href="#projet2">Base de test clients / factures et maquette Figma</a></td>
+          <td>Réalisation du stage de 1re année</td>
+          <td><span class="status done">Terminé</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="todo"><strong>[À COMPLÉTER]</strong> Dépose tes comptes rendus (PDF) dans <code>documents/</code> et ajoute un lien dans le tableau.</div>
+  </section>
+
+  <!-- ===== PROJET 1 ===== -->
+  <section id="projet1">
+    <h2>Projet 1 : Travel World</h2>
+    <p><span class="status progress">En cours</span> &nbsp; Novembre 2026 - février 2027</p>
+
+    <h3>Période et objectifs</h3>
+    <div class="card">
+      <ul class="list">
+        <li><strong>Période :</strong> début en novembre 2026, fin prévue en février 2027.</li>
+        <li><strong>Objectif :</strong> créer un site web qui propose aux utilisateurs des <strong>voyages déjà organisés</strong>, sélectionnés selon leurs <strong>goûts, leur budget et la durée</strong> souhaitée.</li>
+        <li><strong>Besoin :</strong> simplifier la recherche d'un voyage en évitant à l'utilisateur de tout organiser lui-même.</li>
+      </ul>
+    </div>
+
+    <h3>Organisation et technologies</h3>
+    <div class="grid two">
+      <div class="card">
+        <strong>Organisation</strong>
+        <ul class="list">
+          <li>Projet réalisé en <strong>binôme</strong>, sans répartition de rôles fixe.</li>
+          <li>Code partagé et versionné sur <strong>GitHub</strong>.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn outline" href="#" id="lien-github">Dépôt GitHub</a>
+        </div>
+        <div class="todo"><strong>[À COMPLÉTER]</strong> Remplace le <code>#</code> du bouton ci-dessus par le lien de ton dépôt GitHub.</div>
+      </div>
+      <div class="card">
+        <strong>Technologies</strong>
+        <div class="tags">
+          <span class="tag">PHP</span>
+          <span class="tag">Symfony</span>
+          <span class="tag">Doctrine</span>
+          <span class="tag">SQL</span>
+          <span class="tag">GitHub</span>
+        </div>
+        <div class="todo"><strong>[À COMPLÉTER]</strong> Vérifie cette liste et ajoute ce que vous utilisez (Twig, Bootstrap, MySQL, JavaScript...).</div>
+      </div>
+    </div>
+
+    <h3>Réalisations et avancement</h3>
+    <table>
+      <thead><tr><th>Élément</th><th>Statut</th></tr></thead>
+      <tbody>
+        <tr><td>Conception et création de la base de données</td><td><span class="status done">Fait</span></td></tr>
+        <tr><td>Création des destinations</td><td><span class="status done">Fait</span></td></tr>
+        <tr><td>Fixtures (jeu de données de test chargé automatiquement)</td><td><span class="status done">Fait</span></td></tr>
+        <tr><td>Formulaire de préférences (goûts, budget, durée)</td><td><span class="status todo">À faire</span></td></tr>
+        <tr><td>Sélection des voyages adaptés au profil de l'utilisateur</td><td><span class="status todo">À faire</span></td></tr>
+        <tr><td>Affichage des voyages proposés</td><td><span class="status todo">À faire</span></td></tr>
+      </tbody>
+    </table>
+    <div class="todo"><strong>[À COMPLÉTER]</strong> Précise ta part personnelle (par exemple : les entités, les fixtures des destinations, les relations entre tables) et ajuste la liste des tâches restantes (connexion des utilisateurs, etc.).</div>
+
+    <h3>Documents</h3>
+    <div class="grid three">
+      <div class="placeholder"><strong>Capture : dépôt GitHub</strong>images/travelworld-github.png</div>
+      <div class="placeholder"><strong>Capture : base de données</strong>images/travelworld-bdd.png</div>
+      <div class="placeholder"><strong>Capture : fixtures / entités</strong>images/travelworld-code.png</div>
+    </div>
+    <div class="todo"><strong>[À COMPLÉTER]</strong> Ajoute tes captures dans <code>images/</code>. Quand une image est prête, remplace le bloc en pointillés par <code>&lt;figure&gt;&lt;img src="images/nom.png" alt="description"&gt;&lt;figcaption&gt;Légende&lt;/figcaption&gt;&lt;/figure&gt;</code>.</div>
+  </section>
+
+  <!-- ===== PROJET 2 ===== -->
+  <section id="projet2">
+    <h2>Projet 2 : Base de test clients / factures et maquette</h2>
+    <p><span class="status done">Terminé</span> &nbsp; Stage de 1re année, du 25 mai au 3 juillet 2026</p>
+
+    <div class="todo"><strong>À valider avec ton professeur :</strong> ce second projet reprend une réalisation de ton stage de 1re année (d'après ton CV). Si tu as un autre projet de formation, remplace cette section.</div>
+
+    <h3>Période et objectifs</h3>
+    <div class="card">
+      <ul class="list">
+        <li><strong>Période :</strong> pendant le stage chez IT Value Consulting, du 25 mai au 3 juillet 2026.</li>
+        <li><strong>Objectif :</strong> créer une base de données de test (clients, factures) et concevoir une maquette graphique associée.</li>
+      </ul>
+    </div>
+
+    <h3>Organisation et technologies</h3>
+    <div class="grid two">
+      <div class="card">
+        <strong>Organisation</strong>
+        <div class="todo"><strong>[À COMPLÉTER]</strong> Travail seul ou en équipe, encadrement par un tuteur ?</div>
+      </div>
+      <div class="card">
+        <strong>Technologies</strong>
+        <div class="tags">
+          <span class="tag">MySQL</span>
+          <span class="tag">HeidiSQL</span>
+          <span class="tag">Linux</span>
+          <span class="tag">Figma</span>
+        </div>
+      </div>
+    </div>
+
+    <h3>Réalisations et documents</h3>
+    <ul class="list">
+      <li>Création d'une base de test contenant des clients et des factures.</li>
+      <li>Conception d'une maquette graphique avec Figma.</li>
+    </ul>
+    <div class="grid two" style="margin-top:16px">
+      <div class="placeholder"><strong>Maquettes Figma</strong>images/maquette-figma.png</div>
+      <div class="placeholder"><strong>Schéma de la base (clients / factures)</strong>images/schema-bdd-stage.png</div>
+    </div>
+    <div class="todo"><strong>[À COMPLÉTER]</strong> Ajoute tes maquettes Figma et, si possible, une capture HeidiSQL de la base. Pense à vérifier qu'aucune donnée confidentielle n'apparaît.</div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Portfolio BTS SIO SLAM - Nadhir Saf Saf - Session <span id="annee">2027</span></p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
